@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Sweta ❤️</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(to right, #ff758c, #ff7eb3);
+  color: white;
+}
+.container {
+  padding: 20px;
+}
+img {
+  width: 250px;
+  border-radius: 20px;
+  margin-top: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+h1 {
+  font-size: 40px;
+}
+p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: auto;
+}
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: white;
+  color: #ff4b7d;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Happy Birthday Sweta ❤️</h1>
+
+  <img src="photo.jpg" alt="Our Photo">
+
+  <p>
+    Dear Sweta 💖<br><br>
+    Tum meri life ka sabse beautiful part ho. Tumhari smile meri sabse badi happiness hai 😊  
+    Har din tumhare saath aur bhi special lagta hai.<br><br>
+    Aaj ke din bas itna kehna hai —  
+    Thank you meri life mein aane ke liye ❤️<br><br>
+    Happy Birthday My Love 🎂  
+    – Chirag 💕
+  </p>
+
+  <button onclick="playMusic()">Click for Surprise 🎁</button>
+
+  <audio id="music" src="https://www.bensound.com/bensound-music/bensound-romantic.mp3"></audio>
+</div>
+
+<script>
+function playMusic() {
+  document.getElementById("music").play();
+  alert("I Love You Sweta ❤️");
+}
+</script>
+
+</body>
+</html>
